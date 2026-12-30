@@ -13,7 +13,7 @@ A full-stack conversational assistant built with MongoDB, Express, React, and No
 
 ## Requirements
 
-- Node.js 18 or newer (Node 20+ recommended)
+- Node.js 24
 - MongoDB running locally or an Atlas connection string
 - A Groq API key
 
@@ -26,6 +26,14 @@ A full-stack conversational assistant built with MongoDB, Express, React, and No
 5. Open `http://localhost:5173`.
 
 The Express API runs on `http://localhost:5000`. The Vite development server proxies `/api` requests to it.
+
+## Deploy to Render
+
+The root `render.yaml` deploys the React build and Express API as one Render web service. Push the repository to GitHub, then create a Blueprint in Render and select that repository. During Blueprint setup, provide `MONGODB_URI` and `GROQ_API_KEY` when prompted. Render builds the client and starts Express, which serves both the API and the built React app.
+
+For MongoDB Atlas, create a database user and database, then use its connection string for `MONGODB_URI`. Configure Atlas network access to allow the Render service to connect. Keep the Groq key in Render's environment settings and never commit it to the repository.
+
+The Blueprint uses Render's Free web service plan. Free services can spin down after inactivity, so the first request after a quiet period may take longer. A paid plan avoids that limitation.
 
 ## Configuration
 

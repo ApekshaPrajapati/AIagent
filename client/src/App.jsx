@@ -100,7 +100,7 @@ function App() {
 
     <main className="main-panel">
       <header className="topbar">
-        <div className="top-left">{!sidebarOpen && <button className="icon-button open-sidebar" onClick={() => setSidebarOpen(true)}><PanelLeftClose size={17} /></button>}<div className="model-select"><span className="status-dot" />Groq Assistant<ChevronDown size={14} /></div><span className="model-caption">Llama 3.3 70B</span></div>
+        <div className="top-left">{!sidebarOpen && <button className="icon-button open-sidebar" onClick={() => setSidebarOpen(true)}><PanelLeftClose size={17} /></button>}<div className="model-select"><span className="status-dot" />Groq Assistant<ChevronDown size={14} /></div><span className="model-caption">GPT OSS 120B</span></div>
         <div className="top-right"><button className="icon-button help-button" title="About"><CircleHelp size={17} /></button><div className="top-avatar">Y</div></div>
       </header>
 

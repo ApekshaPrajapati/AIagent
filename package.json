@@ -2,11 +2,12 @@
   "name": "groq-mern-agent",
   "version": "1.0.0",
   "private": true,
+  "engines": { "node": ">=24 <25" },
   "scripts": {
     "dev": "concurrently -k -n server,client -c blue,green \"npm run dev:server\" \"npm run dev:client\"",
     "dev:server": "npm --prefix server run dev",
     "dev:client": "npm --prefix client run dev",
-    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "install:all": "npm install --include=dev && npm --prefix server install --include=dev && npm --prefix client install --include=dev",
     "start": "npm --prefix server start"
   },
   "devDependencies": { "concurrently": "^9.1.2" }
